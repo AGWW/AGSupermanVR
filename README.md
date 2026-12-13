@@ -2,7 +2,9 @@
 
 A VR experiment where you fly around a city like Superman. I put it together in a day.
 
-![Flying through the city in VR](flying.gif)
+[![Flying through the city in VR](flying.gif)](https://imgur.com/D4w3O0E)
+
+The [full flight is on Imgur](https://imgur.com/D4w3O0E) if you want to see more. I've got other game clips up in [this album](https://imgur.com/a/anand-gopal-portfolio-xwT8Q2M) too.
 
 ## How it works
 
